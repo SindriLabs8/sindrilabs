@@ -126,10 +126,15 @@ a {
   cursor: pointer;
   transition: 0.3s var(--ease);
 }
+.navright button span {
+  transition: 0.3s var(--ease);
+}
 .navright button:hover,
 .hero-actions button:hover {
   background: var(--gold);
-  transform: translateY(-2px);
+}
+.navright button:hover span {
+  transform: translateX(2px);
 }
 .intro {
   min-height: 100vh;
@@ -1820,10 +1825,11 @@ html.lenis body {
   flex-wrap: wrap;
 }
 .project-tile-stack span {
-  padding: 5px 6px;
+  padding: 8px 12px;
   border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
   color: #d0d2d4;
-  font: 8px var(--mono);
+  font: 9px var(--mono);
   letter-spacing: 0.02em;
 }
 .project-tile:hover {
@@ -1927,6 +1933,7 @@ html.lenis body {
   gap: 14px;
 }
 .skill-tile {
+  cursor: pointer;
   position: relative;
   aspect-ratio: 1/0.92;
   display: flex;
@@ -2118,6 +2125,7 @@ html.lenis body {
   line-height: 1.7;
 }
 .certificate-grid {
+  cursor: pointer;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
@@ -2228,7 +2236,6 @@ html.lenis body {
 .skill-symbol svg {
   width: 25px;
   height: 25px;
-  stroke-width: 1.65;
 }
 .skill-tile:hover .skill-symbol svg {
   filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.18));
@@ -2368,7 +2375,6 @@ html.lenis body {
 }
 .hero-actions button,
 .hero-actions a,
-.navright button,
 .contact-links a,
 .contact-primary {
   transition:
@@ -2378,7 +2384,6 @@ html.lenis body {
     color 0.35s var(--ease);
 }
 .hero-actions button:hover,
-.navright button:hover,
 .contact-primary:hover {
   transform: translate3d(0, -2px, 0);
 }
@@ -3082,13 +3087,21 @@ html.lenis body {
     color 0.3s var(--ease),
     transform 0.3s var(--ease);
 }
+.split-actions button span {
+  transition:
+    background 0.3s var(--ease),
+    color 0.3s var(--ease),
+    transform 0.3s var(--ease);
+}
 .split-actions button {
   background: #0c0d0f;
   color: #efeee9;
 }
 .split-actions button:hover {
-  transform: translateY(-3px);
   background: #3c7fb7;
+}
+.split-actions button:hover span {
+  transform: translateX(3px);
 }
 .split-actions a {
   border-width: 0 0 1px;

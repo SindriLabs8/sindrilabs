@@ -5,7 +5,7 @@ export const domains: [string, string, string[]][] = [
         [
             "Next.js App Router",
             "React 19",
-            "TypeScript",
+            "Framer Motion",
             "Tailwind CSS v4",
             "shadcn/ui",
         ],
@@ -22,9 +22,9 @@ export const domains: [string, string, string[]][] = [
             "Mongoose",
             "REST API",
             "Server Actions",
-            "Supabase Client",
-            "Midtrans",
+            "Midtrans", "Laravel"
         ],
     ],
-    ["03", "Languages & platform", ["Docker", "C++", "Java", "PHP", "Laravel"]],
+    ["03", "Languages", ["Docker", "C++", "Java", "TypeScript",
+        "PHP"]],
 ];

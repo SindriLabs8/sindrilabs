@@ -109,11 +109,7 @@ export default function App() {
     [scrollProgress, setScrollProgress] = useState(0),
     [testimonialIndex, setTestimonialIndex] = useState(0),
     [dragStart, setDragStart] = useState<number | null>(null),
-    [activeExperience, setActiveExperience] = useState(0),
-    [pointerLabel, setPointerLabel] = useState("Open"),
-    [pointerVisible, setPointerVisible] = useState(false),
-    [pointerKind, setPointerKind] = useState("default");
-  const pointerRef = useRef<HTMLDivElement>(null);
+    [activeExperience, setActiveExperience] = useState(0);
   const nav = [
     ["intro", "Index"],
     ["work", "Work"],
@@ -185,35 +181,7 @@ export default function App() {
       root.classList.remove("motion-ready");
     };
   }, []);
-  useEffect(() => {
-    if (!window.matchMedia("(hover:hover) and (pointer:fine)").matches) return;
-    const pointer = pointerRef.current;
-    if (!pointer) return;
-    const move = (event: PointerEvent) => {
-      pointer.style.transform = `translate3d(${event.clientX}px,${event.clientY}px,0) translate3d(-50%,-50%,0)`;
-    };
-    const targets = Array.from(
-      document.querySelectorAll<HTMLElement>("[data-pointer]"),
-    );
-    const enter = (event: Event) => {
-      const target = event.currentTarget as HTMLElement;
-      setPointerLabel(target.dataset.pointer || "Open");
-      setPointerKind(target.dataset.pointerKind || "default");
-      setPointerVisible(true);
-    };
-    const leave = () => setPointerVisible(false);
-    targets.forEach((target) => {
-      target.addEventListener("pointerenter", enter);
-      target.addEventListener("pointerleave", leave);
-      target.addEventListener("pointermove", move);
-    });
-    return () =>
-      targets.forEach((target) => {
-        target.removeEventListener("pointerenter", enter);
-        target.removeEventListener("pointerleave", leave);
-        target.removeEventListener("pointermove", move);
-      });
-  }, []);
+
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) =>
@@ -256,12 +224,7 @@ export default function App() {
   };
   return (
     <main>
-      <div
-        ref={pointerRef}
-        className={`hover-pointer ${pointerVisible ? "visible" : ""} ${pointerKind}`}
-        aria-hidden="true"
-      >
-        <span>{pointerLabel}</span>
+      <div aria-hidden="true">
         <svg className="skill-pointer-shape" viewBox="0 0 32 40" fill="none">
           <path
             d="M3 2v31.5l8.3-7 5.7 11.2 5.3-2.7-5.6-11.1H28L3 2Z"
@@ -329,7 +292,10 @@ export default function App() {
             <Icon n="github" />
           </a>
           <button type="button" onClick={() => go("contact")}>
-            Start a project <Icon n="arrow" size={14} />
+            Start a project{" "}
+            <span>
+              <Icon n="arrow" size={14} />
+            </span>
           </button>
         </div>
       </nav>
@@ -350,7 +316,10 @@ export default function App() {
             </p>
             <div className="split-actions">
               <button type="button" onClick={() => go("work")}>
-                View selected work <Icon n="arrow" />
+                View selected work{" "}
+                <span>
+                  <Icon n="arrow" />
+                </span>
               </button>
               <a href="mailto:trahmadisyawal@gmail.com">
                 Start a conversation <Icon n="mail" />
@@ -371,7 +340,7 @@ export default function App() {
       </section>
       <section className="work project-gallery" id="work">
         <header className="section-head gallery-head" data-reveal>
-          <span>01 / Selected output</span>
+          <span />
           <h2>
             Projects with
             <br />
@@ -392,11 +361,9 @@ export default function App() {
           {projects.map((p, i) => (
             <a
               data-reveal
-              data-pointer="Open"
               className={`project-tile ${p.tone}`}
               key={p.name}
               href={p.url}
-              target="_blank"
               rel="noreferrer"
               aria-label={`Open ${p.name}`}
             >
@@ -418,9 +385,9 @@ export default function App() {
           ))}
         </div>
       </section>
-      <section className="skills-gallery" id="thinking">
+      <section className="skills-gallery">
         <header className="skills-intro" data-reveal>
-          <span>02 / Technical range</span>
+          <span />
           <h2>
             A connected
             <br />
@@ -435,7 +402,6 @@ export default function App() {
           {domains.map(([number, title, items]) => (
             <section
               className="skill-group"
-              data-reveal
               key={title}
               aria-labelledby={`skill-${number}`}
             >
@@ -446,12 +412,7 @@ export default function App() {
               </header>
               <div className="skill-tile-grid">
                 {items.map((skill, index) => (
-                  <article
-                    className="skill-tile"
-                    data-pointer="Explore"
-                    data-pointer-kind="skill"
-                    key={skill}
-                  >
+                  <article className="skill-tile" key={skill}>
                     <SkillLogo skill={skill} />
                     <strong>{skill}</strong>
                     <i>0{index + 1}</i>
@@ -465,7 +426,7 @@ export default function App() {
 
       <section className="certifications" id="certifications">
         <header className="certifications-head" data-reveal>
-          <span>03 / Credentials</span>
+          <span />
           <h2>
             Learning,
             <br />
@@ -478,13 +439,7 @@ export default function App() {
         </header>
         <div className="certificate-grid">
           {certifications.map((certificate) => (
-            <article
-              className="certificate-card"
-              data-reveal
-              data-pointer="✓"
-              data-pointer-kind="certificate"
-              key={certificate.id}
-            >
+            <article className="certificate-card" key={certificate.id}>
               <div className="certificate-art">
                 <Image
                   src={certificate.image}
