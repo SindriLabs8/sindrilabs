@@ -261,15 +261,15 @@ export default function App() {
         aria-valuenow={scrollProgress}
       >
         <i
-          className="block w-full h-full origin-left bg-linear-to-r from-[#6aaee8] to-[#b9dbf6] shadow-[0_1px_10px_rgba(90,166,232,0.56)] will-change-transform"
-          style={{ transform: `scaleX(${scrollProgress / 100})` }}
+          className="block w-full h-full origin-left bg-linear-to-r from-[#6aaee8] to-[#b9dbf6] shadow-[0_1px_10px_rgba(90,166,232,0.56)] will-change-transform transition-transform duration-120 ease-out motion-reduce:transition-none"
+          style={{ transform: "scaleX(var(--scroll-ratio, 0))" }}
         />
         <span className="fixed z-131 top-[14px] right-[27px] max-[800px]:top-[10px] max-[800px]:right-[14px] px-[7px] py-[5px] border border-[rgba(130,190,238,0.33)] rounded-[99px] bg-[rgba(9,12,16,0.9)] backdrop-blur-[10px] text-[#e4f1fc] font-mono text-[8px] tracking-[0.04em] opacity-100 transition-all duration-300 ease-editorial">
           {scrollProgress}%
         </span>
       </div>
       <nav
-        className={`fixed top-[18px] left-1/2 w-[min(1240px,calc(100%-44px))] max-[800px]:w-[calc(100%-24px)] h-[58px] pl-[13px] pr-[9px] border border-line rounded-[16px] bg-[rgba(12,12,12,0.64)] backdrop-blur-[18px] z-125 pointer-events-auto grid grid-cols-[1fr_auto_1fr] max-[800px]:grid-cols-[1fr_auto] items-center transition-[transform,background,box-shadow,border-color] duration-[550ms,450ms,450ms,450ms] ease-editorial ${
+        className={`fixed top-[18px] left-1/2 w-[min(1240px,calc(100%-44px))] max-[800px]:w-[calc(100%-24px)] h-[58px] pl-[13px] pr-[9px] border border-line rounded-[16px] bg-[rgba(12,12,12,0.64)] backdrop-blur-[18px] z-125 pointer-events-auto grid grid-cols-[1fr_auto_1fr] max-[800px]:grid-cols-[1fr_auto] items-center transition-[translate,background,box-shadow,border-color] duration-[550ms,450ms,450ms,450ms] ease-editorial ${
           hidden
             ? "-translate-x-1/2 -translate-y-[100px]"
             : "-translate-x-1/2 translate-y-0 shadow-[0_12px_32px_rgba(0,0,0,calc(0.06+var(--scroll-ratio,0)*0.16))]"
