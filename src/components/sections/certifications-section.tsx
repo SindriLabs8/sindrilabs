@@ -1,5 +1,6 @@
+import CertificationCard from "@/components/certification-card"
 import { certifications } from "@/constants/certification"
-import Image from "next/image"
+import Link from "next/link"
 
 export default function CertificationsSection() {
   return (
@@ -21,38 +22,18 @@ export default function CertificationsSection() {
           Certificates earned through applied coursework and continued practice.
         </p>
       </header>
-      <div className="cursor-pointer grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[16px] max-w-[1280px] mx-auto">
-        {certifications.map((certificate) => (
-          <article
-            className="group p-[11px] border border-line bg-[#11161c] transition-all duration-[450ms] ease-editorial hover:-translate-y-[5px] hover:border-white/[0.28] hover:shadow-[0_20px_44px_rgba(0,0,0,0.24)] nth-[2]:delay-[80ms] nth-[3]:delay-[160ms] last:max-[1000px]:col-span-full last:max-[1000px]:max-w-[calc(50%-8px)] last:max-[640px]:col-auto last:max-[640px]:max-w-none motion-reduce:transition-none"
-            key={certificate.id}
-          >
-            <div className="overflow-hidden aspect-[1.414/1] bg-[#ede8da]">
-              <Image
-                className="block w-full h-full object-cover transition-transform duration-[600ms] ease-editorial group-hover:scale-[1.025]"
-                src={certificate.image}
-                alt={`${certificate.title} certificate`}
-                width={1080}
-                height={765}
-              />
-            </div>
-            <div className="flex justify-between gap-[18px] pt-[16px] px-[5px] pb-[5px]">
-              <div>
-                <span className="m-0 font-mono text-[8px] leading-[1.55] text-muted tracking-[0.045em] uppercase">
-                  {certificate.issuer}
-                </span>
-                <h3 className="max-w-[225px] mt-[8px] mb-0 text-[14px] max-[640px]:text-[13px] leading-[1.15] font-medium tracking-[-0.035em]">
-                  {certificate.title}
-                </h3>
-              </div>
-              <p className="m-0 font-mono text-[8px] leading-[1.55] text-muted tracking-[0.045em] uppercase text-right whitespace-nowrap">
-                {certificate.date}
-                <br />
-                ID {certificate.id}
-              </p>
-            </div>
-          </article>
+      <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[16px] max-w-[1280px] mx-auto">
+        {certifications.slice(0, 3).map((certificate) => (
+          <CertificationCard key={certificate.id} certificate={certificate} />
         ))}
+      </div>
+      <div className="mt-[32px] flex justify-center">
+        <Link
+          href="/certifications"
+          className="border border-line rounded-full px-[16px] py-[11px] font-mono text-[10px] text-paper no-underline transition-all duration-250 ease-editorial hover:bg-paper hover:text-ink"
+        >
+          View all credentials →
+        </Link>
       </div>
     </section>
   )

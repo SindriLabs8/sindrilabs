@@ -6,9 +6,9 @@ import RouteFeedback from "@/components/route-feedback";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sindrilabs.xyz"),
-  title: "Triputra Harza — Full Stack Engineer",
+  title: "Tri Putra Harza — Full Stack Engineer",
   description:
-    "Triputra Harza is a full stack developer building thoughtful web products with React, Node.js, Laravel, and modern web technologies.",
+    "Tri Putra Harza is a full stack developer building thoughtful web products with React, Node.js, Laravel, and modern web technologies.",
   icons: { icon: "/icon.jpg" },
   openGraph: {
     title: "Triputra Harza — Full Stack Engineer",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
         url: "/icon.jpg",
         width: 512,
         height: 512,
-        alt: "Triputra Harza monogram",
+        alt: "Tri Putra Harza monogram",
       },
     ],
   },

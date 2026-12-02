@@ -1,9 +1,10 @@
-"use client"
+"use client";
 
-import Icon from "@/components/icon"
-import { scrollToSection } from "@/lib/scroll"
-import Image from "next/image"
-import { useEffect, useState } from "react"
+import Icon from "@/components/icon";
+import { scrollToSection } from "@/lib/scroll";
+import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useState } from "react";
 
 const NAV_ITEMS = [
   ["intro", "Index"],
@@ -12,59 +13,59 @@ const NAV_ITEMS = [
   ["certifications", "Credentials"],
   ["journey", "Experience"],
   ["contact", "Contact"],
-] as const
+] as const;
 
 export default function Navbar() {
-  const [active, setActive] = useState("intro")
-  const [hidden, setHidden] = useState(false)
-  const [scrollProgress, setScrollProgress] = useState(0)
+  const [active, setActive] = useState("intro");
+  const [hidden, setHidden] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
-    let last = 0
-    let frame = 0
+    let last = 0;
+    let frame = 0;
 
     const update = () => {
-      frame = 0
-      const y = window.scrollY
-      const max = document.documentElement.scrollHeight - window.innerHeight
-      const ratio = max > 0 ? Math.min(y / max, 1) : 0
+      frame = 0;
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(y / max, 1) : 0;
       document.documentElement.style.setProperty(
         "--scroll-ratio",
         ratio.toFixed(4),
-      )
-      setScrollProgress(Math.round(ratio * 100))
-      setHidden(y > 130 && y > last)
-      last = y
+      );
+      setScrollProgress(Math.round(ratio * 100));
+      setHidden(y > 130 && y > last);
+      last = y;
 
-      const marker = window.innerHeight * 0.34
-      let current = "intro"
+      const marker = window.innerHeight * 0.34;
+      let current = "intro";
       NAV_ITEMS.forEach(([id]) => {
-        const section = document.getElementById(id)
+        const section = document.getElementById(id);
         if (section && section.getBoundingClientRect().top <= marker) {
-          current = id
+          current = id;
         }
-      })
-      setActive(current)
-    }
+      });
+      setActive(current);
+    };
 
     const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(update)
-    }
+      if (!frame) frame = requestAnimationFrame(update);
+    };
 
-    update()
-    window.addEventListener("scroll", onScroll, { passive: true })
-    window.addEventListener("resize", onScroll)
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
     return () => {
-      window.removeEventListener("scroll", onScroll)
-      window.removeEventListener("resize", onScroll)
-      if (frame) cancelAnimationFrame(frame)
-    }
-  }, [])
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, []);
 
   const go = (id: string) => {
-    setActive(id)
-    scrollToSection(id)
-  }
+    setActive(id);
+    scrollToSection(id);
+  };
 
   return (
     <>
@@ -95,8 +96,8 @@ export default function Navbar() {
           href="#intro"
           className="flex items-center gap-[8px] font-mono text-[11px]"
           onClick={(event) => {
-            event.preventDefault()
-            go("intro")
+            event.preventDefault();
+            go("intro");
           }}
         >
           <Image
@@ -107,7 +108,7 @@ export default function Navbar() {
             height={24}
             priority
           />
-          <span>Triputra Harza</span>
+          <span>Tri Putra Harza</span>
         </a>
         <div className="flex max-[800px]:hidden p-[3px] rounded-[10px] bg-white/[0.03]">
           {NAV_ITEMS.map(([id, label]) => (
@@ -126,6 +127,12 @@ export default function Navbar() {
           ))}
         </div>
         <div className="justify-self-end flex items-center gap-[11px]">
+          <Link
+            href="/blog"
+            className="font-mono text-[10px] text-muted transition-colors hover:text-paper"
+          >
+            Blog
+          </Link>
           <span
             className="mr-[1px] max-[800px]:block max-[800px]:mr-[3px] text-[#9fcaf0] font-mono text-[8px] tracking-[0.05em]"
             aria-label={`Scroll progress ${scrollProgress}%`}
@@ -154,5 +161,5 @@ export default function Navbar() {
         </div>
       </nav>
     </>
-  )
+  );
 }
