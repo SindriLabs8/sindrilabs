@@ -1,3 +1,4 @@
+import DirectionAwareSelection from "@/components/direction-aware-selection"
 import ProjectCard from "@/components/project-card"
 import { projects } from "@/constants/projects"
 import Link from "next/link"
@@ -14,7 +15,13 @@ export default function WorkSection() {
       >
         <span className="font-mono text-[10px] text-gold uppercase tracking-[0.06em]" />
         <h2 className="m-0 text-[clamp(50px,6vw,92px)] max-[800px]:text-[55px] tracking-[-0.075em] leading-[0.83] font-semibold">
-          Projects with
+          <DirectionAwareSelection
+            className="font-[inherit] leading-[inherit] tracking-[inherit]"
+            color="#3c7fb7"
+          >
+            Projects
+          </DirectionAwareSelection>{" "}
+          with
           <br />
           <em className="font-serif italic font-normal text-[1.02em] tracking-[-0.08em]">
             a point of view.

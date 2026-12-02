@@ -90,7 +90,7 @@ export default function DirectionAwareSelection({
         <ResizeHandle className="-top-[2px] -right-[2px]" />
         <ResizeHandle className="-bottom-[2px] -left-[2px]" />
         <ResizeHandle className="-right-[2px] -bottom-[2px]" />
-        <span className="absolute -top-[1.45em] left-0 whitespace-nowrap bg-[#3c7fb7] px-[0.35em] py-[0.14em] font-mono text-[0.38em] leading-none tracking-[0.06em] text-[#efeee9] opacity-0 transition-opacity duration-150 group-hover/selection:opacity-100 group-focus-visible/selection:opacity-100 motion-reduce:transition-none">
+        <span className="absolute -top-[32px] left-0 whitespace-nowrap bg-[#3c7fb7] px-[7px] py-[5px] font-mono! text-[11px]! font-normal! leading-none! tracking-[0.06em]! text-[#efeee9]! opacity-0 transition-opacity duration-150 group-hover/selection:opacity-100 group-focus-visible/selection:opacity-100 motion-reduce:transition-none">
           {measuredSize.width} × {measuredSize.height} PX
         </span>
       </span>

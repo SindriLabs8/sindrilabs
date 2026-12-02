@@ -1,3 +1,4 @@
+import DirectionAwareSelection from "@/components/direction-aware-selection"
 import Icon from "@/components/icon"
 
 export default function ContactSection() {
@@ -17,7 +18,12 @@ export default function ContactSection() {
         </p>
       </div>
       <h2 className="text-[clamp(55px,7.1vw,108px)] tracking-[-0.075em] leading-[0.83] mt-[65px] mb-[85px] max-[800px]:my-[45px] font-semibold">
-        Let’s make the next
+        Let’s <DirectionAwareSelection
+          className="font-[inherit] leading-[inherit] tracking-[inherit]"
+          color="#5aa6e8"
+        >
+          make
+        </DirectionAwareSelection>{" "}the next
         <br />
         <em className="font-serif italic font-normal text-[1.02em] tracking-[-0.08em]">
           thing matter.

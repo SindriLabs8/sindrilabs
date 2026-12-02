@@ -1,3 +1,4 @@
+import DirectionAwareSelection from "@/components/direction-aware-selection"
 import { domains } from "@/constants/domains"
 import type { IconType } from "react-icons"
 import { FaCode, FaCreditCard, FaJava, FaServer } from "react-icons/fa6"
@@ -68,7 +69,14 @@ export default function SkillsSection() {
         <h2 className="m-0 text-[clamp(53px,6vw,94px)] max-[640px]:text-[58px] font-medium leading-[0.89] tracking-[-0.075em]">
           A connected
           <br />
-          <em className="font-serif italic font-normal">toolkit.</em>
+          <em className="font-serif italic font-normal">
+            <DirectionAwareSelection
+              className="font-[inherit] leading-[inherit] tracking-[inherit]"
+              color="#3c7fb7"
+            >
+              toolkit.
+            </DirectionAwareSelection>
+          </em>
         </h2>
         <p className="m-0 max-w-[215px] text-[#9da1a5] text-[12px] leading-[1.72] max-[1000px]:col-start-2 max-[640px]:mt-[22px]">
           Technology choices made for the whole product—not just the visible

@@ -1,4 +1,5 @@
 import CertificationCard from "@/components/certification-card"
+import DirectionAwareSelection from "@/components/direction-aware-selection"
 import { certifications } from "@/constants/certification"
 import Link from "next/link"
 
@@ -16,7 +17,14 @@ export default function CertificationsSection() {
         <h2 className="m-0 text-[clamp(53px,6vw,94px)] max-[640px]:text-[58px] font-bold leading-[0.89] tracking-[-0.075em]">
           Learning,
           <br />
-          <em className="font-serif italic font-normal">documented.</em>
+          <em className="font-serif italic font-normal">
+            <DirectionAwareSelection
+              className="font-[inherit] leading-[inherit] tracking-[inherit]"
+              color="#3c7fb7"
+            >
+              documented.
+            </DirectionAwareSelection>
+          </em>
         </h2>
         <p className="max-w-[215px] m-0 text-muted text-[12px] leading-[1.7] max-[1000px]:col-start-2 max-[640px]:mt-[22px]">
           Certificates earned through applied coursework and continued practice.

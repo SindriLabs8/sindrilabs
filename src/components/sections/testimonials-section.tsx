@@ -1,5 +1,6 @@
 "use client"
 
+import DirectionAwareSelection from "@/components/direction-aware-selection"
 import Icon from "@/components/icon"
 import { testimonials } from "@/constants/testimonials"
 import { useState } from "react"
@@ -36,7 +37,14 @@ export default function TestimonialsSection() {
         >
           In their
           <br />
-          <em className="font-serif italic font-normal">words.</em>
+          <em className="font-serif italic font-normal">
+            <DirectionAwareSelection
+              className="font-[inherit] leading-[inherit] tracking-[inherit]"
+              color="#5aa6e8"
+            >
+              words.
+            </DirectionAwareSelection>
+          </em>
         </h2>
       </div>
       <div
