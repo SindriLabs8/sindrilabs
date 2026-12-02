@@ -1,0 +1,356 @@
+- generic [active] [ref=e1]:
+  - status [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Triputra Harza" [level=1] [ref=e5]
+      - paragraph [ref=e7]: Opening the archive
+  - main [ref=e8]:
+    - progressbar "Reading progress":
+      - generic: 0%
+    - navigation [ref=e9]:
+      - link "Triputra Harza Triputra Harza" [ref=e10] [cursor=pointer]:
+        - /url: "#intro"
+        - img "Triputra Harza" [ref=e11]
+        - generic [ref=e12]: Triputra Harza
+      - generic [ref=e13]:
+        - button "Index" [ref=e14] [cursor=pointer]
+        - button "Work" [ref=e15] [cursor=pointer]
+        - button "Skills" [ref=e16] [cursor=pointer]
+        - button "Credentials" [ref=e17] [cursor=pointer]
+        - button "Experience" [ref=e18] [cursor=pointer]
+        - button "Contact" [ref=e19] [cursor=pointer]
+      - generic [ref=e20]:
+        - generic "Scroll progress 0%" [ref=e21]: 00%
+        - link "GitHub" [ref=e22] [cursor=pointer]:
+          - /url: https://github.com/THRG1170
+        - button "Start a project" [ref=e25] [cursor=pointer]
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - paragraph [ref=e32]: Triputra Harza / Full-stack engineer
+        - heading [level=1] [ref=e33]:
+          - text: Softwarebuilt to feel
+          - emphasis [ref=e34]: inevitable.
+        - paragraph [ref=e35]: I design and build modern web products where considered interfaces meet durable engineering.
+        - generic [ref=e36]:
+          - button "View selected work" [ref=e37] [cursor=pointer]
+          - link "Start a conversation" [ref=e41] [cursor=pointer]:
+            - /url: mailto:trahmadisyawal@gmail.com
+        - paragraph [ref=e45]: 01 / Introduction
+      - figure [ref=e46]:
+        - img "Portrait of Triputra Harza" [ref=e47]
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - heading [level=2] [ref=e50]:
+          - text: Projects with
+          - emphasis [ref=e51]: a point of view.
+        - paragraph [ref=e52]: Six products, each shaped around a distinct user need and a real technical system.
+      - generic [ref=e53]:
+        - generic [ref=e54]: Selected projects
+        - generic [ref=e55]: 06 in the archive
+      - generic [ref=e56]:
+        - link "Open TrialVerse V2" [ref=e57] [cursor=pointer]:
+          - /url: https://trialverse-social.vercel.app/
+          - generic [ref=e58]:
+            - generic [ref=e59]: "01"
+            - generic [ref=e60]: Current main project / Social platform
+          - generic [ref=e65]:
+            - heading "TrialVerse V2" [level=3] [ref=e66]
+            - paragraph [ref=e67]: A full-stack social platform built from zero around modern architecture, realtime interaction, authentication, authorization, and a scalable Supabase backend.
+          - generic [ref=e68]:
+            - generic [ref=e69]: Next.js
+            - generic [ref=e70]: Supabase
+            - generic [ref=e71]: Realtime
+            - generic [ref=e72]: Payment Gateway
+        - link "Open Personal Portfolio" [ref=e73] [cursor=pointer]:
+          - /url: https://sindrilabs.xyz/
+          - generic [ref=e74]:
+            - generic [ref=e75]: "02"
+            - generic [ref=e76]: Personal portfolio
+          - generic [ref=e81]:
+            - heading "Personal Portfolio" [level=3] [ref=e82]
+            - paragraph [ref=e83]: An editorial portfolio experiment focused on premium UI/UX and a clear personal product-engineering point of view.
+          - generic [ref=e84]:
+            - generic [ref=e85]: Next.js
+            - generic [ref=e86]: Motion Js
+            - generic [ref=e87]: TypeScript
+            - generic [ref=e88]: Tailwind CSS
+        - link "Open Realtime Point of Sales" [ref=e89] [cursor=pointer]:
+          - /url: https://github.com/SindriLabs8
+          - generic [ref=e90]:
+            - generic [ref=e91]: "03"
+            - generic [ref=e92]: POS system
+          - generic [ref=e97]:
+            - heading "Realtime Point of Sales" [level=3] [ref=e98]
+            - paragraph [ref=e99]: A realtime operational system for products, orders, inventory, transactions, and live dashboard visibility.
+          - generic [ref=e100]:
+            - generic [ref=e101]: Next.js
+            - generic [ref=e102]: Supabase
+            - generic [ref=e103]: Payment Gateway
+            - generic [ref=e104]: Realtime
+        - link "Open Ariel Blog" [ref=e105] [cursor=pointer]:
+          - /url: https://github.com/SindriLabs8
+          - generic [ref=e106]:
+            - generic [ref=e107]: "04"
+            - generic [ref=e108]: Modern blog CMS
+          - generic [ref=e113]:
+            - heading "Ariel Blog" [level=3] [ref=e114]
+            - paragraph [ref=e115]: A responsive writing surface with a clean CMS-oriented foundation and rich content support.
+          - generic [ref=e116]:
+            - generic [ref=e117]: Next.js
+            - generic [ref=e118]: TypeScript
+            - generic [ref=e119]: Tailwind CSS
+            - generic [ref=e120]: Markdown
+        - link "Open TrialVerse V1" [ref=e121] [cursor=pointer]:
+          - /url: https://github.com/SindriLabs8
+          - generic [ref=e122]:
+            - generic [ref=e123]: "05"
+            - generic [ref=e124]: Early product iteration
+          - generic [ref=e129]:
+            - heading "TrialVerse V1" [level=3] [ref=e130]
+            - paragraph [ref=e131]: The first frontend version of TrialVerse, before evolving into the current full-stack V2 architecture.
+          - generic [ref=e132]:
+            - generic [ref=e133]: Next.js
+            - generic [ref=e134]: Tailwind CSS
+            - generic [ref=e135]: TypeScript
+        - link "Open Ticket Management" [ref=e136] [cursor=pointer]:
+          - /url: https://course-frontend-wine.vercel.app/
+          - generic [ref=e137]:
+            - generic [ref=e138]: "06"
+            - generic [ref=e139]: Learning management UI
+          - generic [ref=e144]:
+            - heading "Ticket Management" [level=3] [ref=e145]
+            - paragraph [ref=e146]: A learning management system interface shaped around dashboard, course, lesson, and authentication flows.
+          - generic [ref=e147]:
+            - generic [ref=e148]: Next.js
+            - generic [ref=e149]: Tailwind CSS
+            - generic [ref=e150]: TypeScript
+    - generic [ref=e151]:
+      - generic [ref=e152]:
+        - heading [level=2] [ref=e153]:
+          - text: A connected
+          - emphasis [ref=e154]: toolkit.
+        - paragraph [ref=e155]: Technology choices made for the whole product—not just the visible layer.
+      - generic [ref=e156]:
+        - region "Frontend engineering" [ref=e157]:
+          - generic [ref=e158]:
+            - generic [ref=e159]: "01"
+            - heading "Frontend engineering" [level=3] [ref=e160]
+          - generic [ref=e161]:
+            - article [ref=e162] [cursor=pointer]:
+              - strong [ref=e166]: Next.js App Router
+              - generic [ref=e167]: "01"
+            - article [ref=e168] [cursor=pointer]:
+              - strong [ref=e172]: React 19
+              - generic [ref=e173]: "02"
+            - article [ref=e174] [cursor=pointer]:
+              - strong [ref=e178]: Framer Motion
+              - generic [ref=e179]: "03"
+            - article [ref=e180] [cursor=pointer]:
+              - strong [ref=e184]: Tailwind CSS v4
+              - generic [ref=e185]: "04"
+            - article [ref=e186] [cursor=pointer]:
+              - strong [ref=e190]: shadcn/ui
+              - generic [ref=e191]: "05"
+        - region "Product data & backend" [ref=e192]:
+          - generic [ref=e193]:
+            - generic [ref=e194]: "02"
+            - heading "Product data & backend" [level=3] [ref=e195]
+          - generic [ref=e196]:
+            - article [ref=e197] [cursor=pointer]:
+              - strong [ref=e201]: Supabase
+              - generic [ref=e202]: "01"
+            - article [ref=e203] [cursor=pointer]:
+              - strong [ref=e207]: PostgreSQL
+              - generic [ref=e208]: "02"
+            - article [ref=e209] [cursor=pointer]:
+              - strong [ref=e213]: Node.js
+              - generic [ref=e214]: "03"
+            - article [ref=e215] [cursor=pointer]:
+              - strong [ref=e219]: Express.js
+              - generic [ref=e220]: "04"
+            - article [ref=e221] [cursor=pointer]:
+              - strong [ref=e225]: MongoDB
+              - generic [ref=e226]: "05"
+            - article [ref=e227] [cursor=pointer]:
+              - strong [ref=e231]: Mongoose
+              - generic [ref=e232]: "06"
+            - article [ref=e233] [cursor=pointer]:
+              - strong [ref=e237]: REST API
+              - generic [ref=e238]: "07"
+            - article [ref=e239] [cursor=pointer]:
+              - strong [ref=e243]: Server Actions
+              - generic [ref=e244]: "08"
+            - article [ref=e245] [cursor=pointer]:
+              - strong [ref=e249]: Midtrans
+              - generic [ref=e250]: "09"
+            - article [ref=e251] [cursor=pointer]:
+              - strong [ref=e255]: Laravel
+              - generic [ref=e256]: "010"
+        - region "Languages" [ref=e257]:
+          - generic [ref=e258]:
+            - generic [ref=e259]: "03"
+            - heading "Languages" [level=3] [ref=e260]
+          - generic [ref=e261]:
+            - article [ref=e262] [cursor=pointer]:
+              - strong [ref=e266]: Docker
+              - generic [ref=e267]: "01"
+            - article [ref=e268] [cursor=pointer]:
+              - strong [ref=e272]: C++
+              - generic [ref=e273]: "02"
+            - article [ref=e274] [cursor=pointer]:
+              - strong [ref=e278]: Java
+              - generic [ref=e279]: "03"
+            - article [ref=e280] [cursor=pointer]:
+              - strong [ref=e284]: TypeScript
+              - generic [ref=e285]: "04"
+            - article [ref=e286] [cursor=pointer]:
+              - strong [ref=e290]: PHP
+              - generic [ref=e291]: "05"
+    - generic [ref=e292]:
+      - generic [ref=e293]:
+        - heading [level=2] [ref=e294]:
+          - text: Learning,
+          - emphasis [ref=e295]: documented.
+        - paragraph [ref=e296]: Certificates earned through applied coursework and continued practice.
+      - generic [ref=e297] [cursor=pointer]:
+        - article [ref=e298]:
+          - 'img "Fullstack Next JS: Realtime Point Of Sale Apps certificate" [ref=e300]'
+          - generic [ref=e301]:
+            - generic [ref=e302]:
+              - text: WPU Course
+              - 'heading "Fullstack Next JS: Realtime Point Of Sale Apps" [level=3] [ref=e303]'
+            - paragraph [ref=e304]: 22 Jun 2026ID VHK0G1EC
+        - article [ref=e305]:
+          - 'img "Fullstack Next JS: Realtime Point Of Sale Apps certificate" [ref=e307]'
+          - generic [ref=e308]:
+            - generic [ref=e309]:
+              - text: WPU Course
+              - 'heading "Fullstack Next JS: Realtime Point Of Sale Apps" [level=3] [ref=e310]'
+            - paragraph [ref=e311]: 22 Jun 2026ID 6QB4YQNH
+        - article [ref=e312]:
+          - img "HTML, CSS, JavaScript certificate" [ref=e314]
+          - generic [ref=e315]:
+            - generic [ref=e316]:
+              - text: Juliana Silva
+              - heading "HTML, CSS, JavaScript" [level=3] [ref=e317]
+            - paragraph [ref=e318]: Course completionID —
+    - generic [ref=e319]:
+      - complementary [ref=e320]:
+        - generic [ref=e321]: 04 / Experience
+        - paragraph [ref=e322]: "2020"
+        - heading "The first commit" [level=2] [ref=e323]
+        - paragraph [ref=e324]: "Curiosity during lockdown became a daily practice: programming, small experiments, and the realization that software could make ideas tangible."
+        - generic [ref=e325]:
+          - generic [ref=e326]: "01"
+          - generic [ref=e328]: "05"
+      - generic [ref=e329]:
+        - article [ref=e330]:
+          - generic [ref=e331]: "2020"
+          - generic [ref=e332]:
+            - heading "The first commit" [level=3] [ref=e333]
+            - paragraph [ref=e334]: "Curiosity during lockdown became a daily practice: programming, small experiments, and the realization that software could make ideas tangible."
+          - generic [ref=e335]: "01"
+        - article [ref=e336]:
+          - generic [ref=e337]: 2021–2023
+          - generic [ref=e338]:
+            - heading "The foundations" [level=3] [ref=e339]
+            - paragraph [ref=e340]: Static sites, the DOM, React, and small product experiments turned concepts into a useful working vocabulary for the web.
+          - generic [ref=e341]: "02"
+        - article [ref=e342]:
+          - generic [ref=e343]: "2024"
+          - generic [ref=e344]:
+            - heading "Systems, end to end" [level=3] [ref=e345]
+            - paragraph [ref=e346]: Backend APIs, databases, and the MERN stack brought the whole product into view—from first interaction through deployment.
+          - generic [ref=e347]: "03"
+        - article [ref=e348]:
+          - generic [ref=e349]: "2025"
+          - generic [ref=e350]:
+            - heading "Modern product infrastructure" [level=3] [ref=e351]
+            - paragraph [ref=e352]: A deeper move into Supabase, Vercel deployment, AWS fundamentals, and practical DevOps—connecting frontend craft to dependable application infrastructure.
+          - generic [ref=e353]: "04"
+        - article [ref=e354]:
+          - generic [ref=e355]: "2026"
+          - generic [ref=e356]:
+            - heading "Sharper systems thinking" [level=3] [ref=e357]
+            - paragraph [ref=e358]: Exploring networking foundations, application security, and AI while deepening the modern tools and product skills developed throughout 2025.
+          - generic [ref=e359]: "05"
+    - region "In their words." [ref=e360]:
+      - generic [ref=e361]:
+        - text: 05 / Testimonials
+        - heading [level=2] [ref=e362]:
+          - text: In their
+          - emphasis [ref=e363]: words.
+      - generic [ref=e364]:
+        - blockquote [ref=e365]:
+          - paragraph [ref=e366]: “Triputra is exceptionally dependable. He understands the task quickly, communicates clearly, and keeps pushing the work until the smallest details feel right.”
+          - generic [ref=e367]: Ariel Hutomo
+        - generic [ref=e368]:
+          - button "Previous testimonial" [ref=e369] [cursor=pointer]
+          - generic [ref=e372]: 01 / 07
+          - button "Next testimonial" [ref=e373] [cursor=pointer]
+    - region "Triputra Harza creative index" [ref=e376]:
+      - generic [ref=e377]:
+        - generic [ref=e378]: 06 / The signal
+        - paragraph [ref=e379]: Words that shape the work.
+      - generic "Animated word search" [ref=e380]:
+        - paragraph [ref=e381]:
+          - text: QWE
+          - generic [ref=e382]: TRIPUTRAHARZA
+          - text: PLATFORM
+        - paragraph [ref=e383]: RAIVOICEAGENTBVCXZQPLKM
+        - paragraph [ref=e384]:
+          - text: YOUTUB
+          - generic [ref=e385]: WEBBUILDER
+          - text: NELQPLK
+        - paragraph [ref=e386]:
+          - text: WERT
+          - generic [ref=e387]: VIBECODINGIDE
+          - text: TYQW
+        - paragraph [ref=e388]:
+          - text: AINEWS
+          - generic [ref=e389]: FULLSTACK
+          - text: RMBHNMK
+        - paragraph [ref=e390]:
+          - text: G
+          - generic [ref=e391]: PRODUCTCRAFT
+          - text: FIRMBNMK
+        - paragraph [ref=e392]:
+          - text: HCONTENT
+          - generic [ref=e393]: SYSTEMTHINKING
+        - paragraph [ref=e394]: JCONSULTINGBWCXZZLQWER
+        - paragraph [ref=e395]: KSUPPORTAGENTMNBVCXQPL
+      - paragraph [ref=e396]: TRIPUTRAHARZA · WEBBUILDER · VIBECODINGIDE · FULLSTACK · PRODUCTCRAFT · SYSTEMTHINKING
+    - generic [ref=e397]:
+      - generic [ref=e398]:
+        - generic [ref=e399]: 07 / Open channel
+        - paragraph [ref=e400]: For ambitious web products, thoughtful collaborations, or a useful conversation.
+      - heading [level=2] [ref=e401]:
+        - text: Let’s make the next
+        - emphasis [ref=e402]: thing matter.
+      - generic [ref=e403]:
+        - link "Direct line trahmadisyawal @gmail.com" [ref=e404] [cursor=pointer]:
+          - /url: mailto:trahmadisyawal@gmail.com
+          - generic [ref=e405]: Direct line
+          - strong [ref=e406]: trahmadisyawal@gmail.com
+        - generic [ref=e409]:
+          - paragraph [ref=e410]:
+            - generic [ref=e411]: Location
+            - text: Palu, Sulawesi Tengah, Indonesia
+          - paragraph [ref=e412]:
+            - generic [ref=e413]: Timezone
+            - text: WITA / UTC+8
+          - paragraph [ref=e414]:
+            - generic [ref=e415]: Availability
+            - text: Open for meaningful work
+        - generic [ref=e416]:
+          - link "GitHub" [ref=e417] [cursor=pointer]:
+            - /url: https://github.com/THRG1170
+          - link "X / Twitter" [ref=e420] [cursor=pointer]:
+            - /url: https://x.com/triputraharza
+    - generic [ref=e423]:
+      - link "Triputra Harza TH" [ref=e424] [cursor=pointer]:
+        - /url: "#intro"
+        - img "Triputra Harza" [ref=e425]
+        - generic [ref=e426]: TH
+      - generic [ref=e427]: © 2025 Triputra Harza
+      - generic [ref=e428]: Made with care / no shortcuts
+  - alert [ref=e429]
