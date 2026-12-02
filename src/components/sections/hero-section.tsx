@@ -1,6 +1,8 @@
-import Icon from "@/components/icon"
-import ScrollButton from "@/components/scroll-button"
-import Image from "next/image"
+import DirectionAwareSelection from "@/components/direction-aware-selection";
+import Icon from "@/components/icon";
+import ScrollButton from "@/components/scroll-button";
+import Image from "next/image";
+import { FaLaravel, FaNodeJs, FaReact } from "react-icons/fa";
 
 export default function HeroSection() {
   return (
@@ -17,17 +19,50 @@ export default function HeroSection() {
             Triputra Harza / Full-stack engineer
           </p>
           <h1 className="max-w-[780px] m-0 text-[#050505] text-[clamp(76px,8.9vw,146px)] font-bold leading-[0.73] tracking-[-0.103em] max-[800px]:text-[clamp(52px,14vw,78px)] max-[800px]:leading-[0.8] max-[800px]:tracking-[-0.09em]">
-            Software
+            <DirectionAwareSelection
+              className="font-[inherit] leading-[inherit] tracking-[inherit]"
+              color="#3c7fb7"
+            >
+              Software
+            </DirectionAwareSelection>
             <br />
-            built to feel
+            <DirectionAwareSelection
+              className="font-[inherit] leading-[inherit] tracking-[inherit]"
+              color="#3c7fb7"
+            >
+              built
+            </DirectionAwareSelection>{" "}
+            to feel
             <br />
             <em className="font-serif italic font-normal tracking-[-0.12em]">
               inevitable.
             </em>
           </h1>
-          <p className="max-w-[450px] mt-[42px] mb-0 text-[#343434] font-mono text-[15px] leading-[1.55] tracking-[-0.035em] max-[800px]:max-w-[360px] max-[800px]:mt-[27px] max-[800px]:text-[12px] max-[800px]:leading-[1.6]">
-            I design and build modern web products where considered interfaces
-            meet durable engineering.
+          <p className="max-w-[500px] mt-[42px] mb-0 text-[#343434] font-mono text-[15px] leading-[1.65] tracking-[-0.035em] max-[800px]:max-w-[360px] max-[800px]:mt-[27px] max-[800px]:text-[12px] max-[800px]:leading-[1.75]">
+            I design and build modern web products with{" "}
+            <DirectionAwareSelection
+              color="#61dafb"
+              logo={<FaReact size={15} />}
+              size={15}
+            >
+              React
+            </DirectionAwareSelection>{" "}
+            <DirectionAwareSelection
+              color="#7cc74c"
+              logo={<FaNodeJs size={15} />}
+              size={15}
+            >
+              Node.js
+            </DirectionAwareSelection>{" "}
+            and{" "}
+            <DirectionAwareSelection
+              color="#ff2d20"
+              logo={<FaLaravel size={15} />}
+              size={15}
+            >
+              Laravel
+            </DirectionAwareSelection>{" "}
+            with considered interfaces that meet durable engineering.
           </p>
           <div className="flex items-center gap-[18px] mt-[25px] max-[800px]:gap-[15px] max-[800px]:mt-[20px] max-[800px]:flex-wrap">
             <ScrollButton
@@ -65,5 +100,5 @@ export default function HeroSection() {
         </figure>
       </div>
     </section>
-  )
+  );
 }
