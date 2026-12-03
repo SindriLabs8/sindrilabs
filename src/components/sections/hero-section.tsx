@@ -1,6 +1,7 @@
 import DirectionAwareSelection from "@/components/direction-aware-selection";
 import Icon from "@/components/icon";
 import ScrollButton from "@/components/scroll-button";
+import { EncryptedText } from "@/components/ui/encrypted-text";
 import Image from "next/image";
 import { FaLaravel, FaNodeJs, FaReact } from "react-icons/fa";
 
@@ -16,60 +17,69 @@ export default function HeroSection() {
           data-reveal
         >
           <p className="m-0 font-mono text-[10px] tracking-[0.065em] uppercase absolute top-[98px] left-[clamp(34px,5vw,78px)] text-[#555] max-[800px]:top-[87px] max-[800px]:left-[22px] max-[800px]:text-[8px]">
-            Triputra Harza / Full-stack engineer
+            <EncryptedText
+              text="Triputra Harza / Full-stack engineer"
+              waitForIntro
+            />
           </p>
           <h1 className="max-w-[780px] m-0 text-[#050505] text-[clamp(76px,8.9vw,146px)] font-bold leading-[0.73] tracking-[-0.103em] max-[800px]:text-[clamp(52px,14vw,78px)] max-[800px]:leading-[0.8] max-[800px]:tracking-[-0.09em]">
             <DirectionAwareSelection
               className="font-[inherit] leading-[inherit] tracking-[inherit]"
               color="#3c7fb7"
             >
-              Software
+              <EncryptedText text="Software" waitForIntro />
             </DirectionAwareSelection>
             <br />
             <DirectionAwareSelection
               className="font-[inherit] leading-[inherit] tracking-[inherit]"
               color="#3c7fb7"
             >
-              built
+              <EncryptedText text="built" waitForIntro />
             </DirectionAwareSelection>{" "}
-            to feel
+            <EncryptedText text="to feel" waitForIntro />
             <br />
             <em className="font-serif italic font-normal tracking-[-0.12em]">
-              inevitable.
+              <EncryptedText text="inevitable." waitForIntro />
             </em>
           </h1>
           <p className="max-w-[500px] mt-[42px] mb-0 text-[#343434] font-mono text-[15px] leading-[1.65] tracking-[-0.035em] max-[800px]:max-w-[360px] max-[800px]:mt-[27px] max-[800px]:text-[12px] max-[800px]:leading-[1.75]">
-            I design and build modern web products with{" "}
+            <EncryptedText
+              text="I design and build modern web products with"
+              waitForIntro
+            />{" "}
             <DirectionAwareSelection
               color="#61dafb"
               logo={<FaReact size={15} />}
               size={15}
             >
-              React
+              <EncryptedText text="React" waitForIntro />
             </DirectionAwareSelection>{" "}
             <DirectionAwareSelection
               color="#7cc74c"
               logo={<FaNodeJs size={15} />}
               size={15}
             >
-              Node.js
+              <EncryptedText text="Node.js" waitForIntro />
             </DirectionAwareSelection>{" "}
-            and{" "}
+            <EncryptedText text="and" waitForIntro />{" "}
             <DirectionAwareSelection
               color="#ff2d20"
               logo={<FaLaravel size={15} />}
               size={15}
             >
-              Laravel
+              <EncryptedText text="Laravel" waitForIntro />
             </DirectionAwareSelection>{" "}
-            with considered interfaces that meet durable engineering.
+            <EncryptedText
+              text="with considered interfaces that meet durable engineering."
+              waitForIntro
+            />
           </p>
           <div className="flex items-center gap-[18px] mt-[25px] max-[800px]:gap-[15px] max-[800px]:mt-[20px] max-[800px]:flex-wrap">
             <ScrollButton
               targetId="work"
               className="group flex items-center gap-[10px] py-[13px] px-[14px] border border-[#0c0d0f] bg-[#0c0d0f] text-[#efeee9] font-mono text-[11px] font-semibold max-[800px]:text-[10px] cursor-pointer transition-all duration-300 ease-editorial hover:bg-[#3c7fb7] motion-reduce:transition-none"
             >
-              View selected work{" "}
+              <EncryptedText text="View selected work" waitForIntro />{" "}
               <span className="transition-transform duration-300 ease-editorial group-hover:translate-x-[3px]">
                 <Icon n="arrow" />
               </span>
@@ -78,11 +88,12 @@ export default function HeroSection() {
               className="flex items-center gap-[10px] border-0 border-b border-[#0c0d0f] bg-transparent text-[#0c0d0f] font-mono text-[11px] font-semibold max-[800px]:text-[10px] py-[13px] px-0 cursor-pointer transition-all duration-300 ease-editorial hover:translate-x-[4px] motion-reduce:transition-none"
               href="mailto:trahmadisyawal@gmail.com"
             >
-              Start a conversation <Icon n="mail" />
+              <EncryptedText text="Start a conversation" waitForIntro />{" "}
+              <Icon n="mail" />
             </a>
           </div>
           <p className="m-0 font-mono text-[10px] tracking-[0.065em] uppercase absolute bottom-[34px] left-[clamp(34px,5vw,78px)] text-[#666] max-[800px]:bottom-[27px] max-[800px]:left-[22px] max-[800px]:text-[8px]">
-            01 / Introduction
+            <EncryptedText text="01 / Introduction" waitForIntro />
           </p>
         </div>
         <figure

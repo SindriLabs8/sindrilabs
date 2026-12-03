@@ -1,6 +1,7 @@
 import DirectionAwareSelection from "@/components/direction-aware-selection"
 import ProjectCard from "@/components/project-card"
 import { projects } from "@/constants/projects"
+import { EncryptedText } from "@/components/ui/encrypted-text"
 import Link from "next/link"
 
 export default function WorkSection() {
@@ -19,22 +20,31 @@ export default function WorkSection() {
             className="font-[inherit] leading-[inherit] tracking-[inherit]"
             color="#3c7fb7"
           >
-            Projects
+            <EncryptedText text="Projects" waitForIntro />
           </DirectionAwareSelection>{" "}
-          with
+          <EncryptedText text="with" waitForIntro />
           <br />
           <em className="font-serif italic font-normal text-[1.02em] tracking-[-0.08em]">
-            a point of view.
+            <EncryptedText text="a point of view." waitForIntro />
           </em>
         </h2>
         <p className="text-muted text-[12px] leading-[1.65] max-w-[220px] max-[800px]:m-0">
-          Six products, each shaped around a distinct user need and a real
-          technical system.
+          <EncryptedText
+            text="Six products, each shaped around a distinct user need and a real technical system."
+            waitForIntro
+          />
         </p>
       </header>
       <div className="flex justify-between items-center mb-[18px] max-[640px]:mb-[12px] text-muted font-mono text-[9px] tracking-[0.08em] uppercase">
-        <span>Selected projects</span>
-        <span>{projects.length.toString().padStart(2, "0")} in the archive</span>
+        <span>
+          <EncryptedText text="Selected projects" waitForIntro />
+        </span>
+        <span>
+          <EncryptedText
+            text={`${projects.length.toString().padStart(2, "0")} in the archive`}
+            waitForIntro
+          />
+        </span>
       </div>
       <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[14px]">
         {projects.slice(0, 3).map((project, index) => (
@@ -46,7 +56,7 @@ export default function WorkSection() {
           href="/projects"
           className="border border-line rounded-full px-[16px] py-[11px] font-mono text-[10px] text-paper no-underline transition-all duration-250 ease-editorial hover:bg-paper hover:text-ink"
         >
-          View all projects →
+          <EncryptedText text="View all projects →" waitForIntro />
         </Link>
       </div>
     </section>

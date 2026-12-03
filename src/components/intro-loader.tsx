@@ -10,10 +10,16 @@ export default function IntroLoader() {
   const reducedMotion = useReducedMotion()
   const timer = useRef<number | null>(null)
 
+  const handleExitComplete = () => {
+    document.body.dataset.introStartedAt = performance.now().toString()
+    document.body.dataset.introComplete = "true"
+    window.dispatchEvent(new Event("intro-loader-complete"))
+  }
+
   useEffect(() => {
     timer.current = window.setTimeout(
       () => setVisible(false),
-      reducedMotion ? 360 : 980,
+      reducedMotion ? 360 : 4000,
     )
     return () => {
       if (timer.current) window.clearTimeout(timer.current)
@@ -21,10 +27,10 @@ export default function IntroLoader() {
   }, [reducedMotion])
 
   return (
-    <AnimatePresence>
+    <AnimatePresence onExitComplete={handleExitComplete}>
       {visible && (
         <motion.div
-          className="fixed inset-0 z-[999999999] overflow-hidden bg-ink text-paper isolate animate-[wordmark-loader-failsafe_0.2s_cubic-bezier(0.22,1,0.36,1)_1.35s_forwards] motion-reduce:animate-[wordmark-loader-failsafe_0.01s_linear_0.12s_forwards] after:content-[''] after:pointer-events-none after:absolute after:inset-0 after:bg-[radial-gradient(ellipse_at_50%_48%,rgba(77,127,168,0.06),transparent_46%)]"
+          className="fixed inset-0 z-[999999999] overflow-hidden bg-ink text-paper isolate animate-[wordmark-loader-failsafe_0.2s_cubic-bezier(0.22,1,0.36,1)_4.35s_forwards] motion-reduce:animate-[wordmark-loader-failsafe_0.01s_linear_0.12s_forwards] after:content-[''] after:pointer-events-none after:absolute after:inset-0 after:bg-[radial-gradient(ellipse_at_50%_48%,rgba(77,127,168,0.06),transparent_46%)]"
           role="status"
           aria-live="polite"
           initial={{ opacity: 1 }}

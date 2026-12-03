@@ -1,5 +1,6 @@
 import CertificationCard from "@/components/certification-card";
 import { certifications } from "@/constants/certification";
+import { EncryptedText } from "@/components/ui/encrypted-text";
 import Link from "next/link";
 
 export default function CertificationsPage() {
@@ -13,16 +14,18 @@ export default function CertificationsPage() {
           href="/"
           className="inline-block mb-[28px] font-mono text-[10px] tracking-[0.08em] uppercase text-gold no-underline"
         >
-          ← Back home
+          <EncryptedText text="← Back home" waitForIntro />
         </Link>
 
         <h1 className="m-0 text-[clamp(58px,8vw,116px)] font-bold leading-[0.82] tracking-[-0.08em]">
-          Learning,
+          <EncryptedText text="Learning," waitForIntro />
           <br />
-          <em className="font-serif font-normal italic">documented.</em>
+          <em className="font-serif font-normal italic">
+            <EncryptedText text="documented." waitForIntro />
+          </em>
         </h1>
         <p className="m-0 mt-[18px] font-mono text-[10px] tracking-[0.08em] uppercase text-gold">
-          Credentials archive
+          <EncryptedText text="Credentials archive" waitForIntro />
         </p>
       </header>
       <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[16px] max-w-[1280px] mx-auto">

@@ -1,6 +1,7 @@
 import CertificationCard from "@/components/certification-card"
 import DirectionAwareSelection from "@/components/direction-aware-selection"
 import { certifications } from "@/constants/certification"
+import { EncryptedText } from "@/components/ui/encrypted-text"
 import Link from "next/link"
 
 export default function CertificationsSection() {
@@ -15,19 +16,22 @@ export default function CertificationsSection() {
       >
         <span className="self-start font-mono text-[9px] text-gold tracking-[0.08em] uppercase max-[640px]:block max-[640px]:mb-[16px]" />
         <h2 className="m-0 text-[clamp(53px,6vw,94px)] max-[640px]:text-[58px] font-bold leading-[0.89] tracking-[-0.075em]">
-          Learning,
+          <EncryptedText text="Learning," waitForIntro />
           <br />
           <em className="font-serif italic font-normal">
             <DirectionAwareSelection
               className="font-[inherit] leading-[inherit] tracking-[inherit]"
               color="#3c7fb7"
             >
-              documented.
+              <EncryptedText text="documented." waitForIntro />
             </DirectionAwareSelection>
           </em>
         </h2>
         <p className="max-w-[215px] m-0 text-muted text-[12px] leading-[1.7] max-[1000px]:col-start-2 max-[640px]:mt-[22px]">
-          Certificates earned through applied coursework and continued practice.
+          <EncryptedText
+            text="Certificates earned through applied coursework and continued practice."
+            waitForIntro
+          />
         </p>
       </header>
       <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[16px] max-w-[1280px] mx-auto">
@@ -40,7 +44,7 @@ export default function CertificationsSection() {
           href="/certifications"
           className="border border-line rounded-full px-[16px] py-[11px] font-mono text-[10px] text-paper no-underline transition-all duration-250 ease-editorial hover:bg-paper hover:text-ink"
         >
-          View all credentials →
+          <EncryptedText text="View all credentials →" waitForIntro />
         </Link>
       </div>
     </section>
