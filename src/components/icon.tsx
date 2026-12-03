@@ -1,6 +1,12 @@
 import type { ReactNode } from "react"
 
-export type IconName = "arrow" | "github" | "mail" | "x" | "external" | "plus"
+export type IconName =
+  | "arrow"
+  | "github"
+  | "mail"
+  | "x"
+  | "external"
+  | "plus"
 
 const paths: Record<IconName, ReactNode> = {
   arrow: <path d="M4 12h15m-6-6 6 6-6 6" />,
