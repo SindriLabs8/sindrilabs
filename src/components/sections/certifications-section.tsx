@@ -5,17 +5,18 @@ import { EncryptedText } from "@/components/ui/encrypted-text"
 import Link from "next/link"
 
 export default function CertificationsSection() {
+  const featuredCertifications = certifications.slice(0, 3)
+
   return (
     <section
       className="py-[150px] px-[max(5vw,32px)] max-[640px]:py-[96px] max-[640px]:px-[24px] bg-[#0c1015] text-paper"
       id="certifications"
     >
       <header
-        className="grid grid-cols-[1fr_2fr_1fr] max-[1000px]:grid-cols-[1fr_1.6fr] max-[640px]:block gap-[30px] items-end max-w-[1280px] mx-auto mb-[72px] max-[640px]:mb-[45px]"
+        className="grid grid-cols-[minmax(0,1fr)_minmax(220px,0.55fr)] max-[640px]:grid-cols-1 gap-[clamp(24px,5vw,64px)] items-end max-w-[1280px] mx-auto mb-[clamp(44px,7vw,72px)]"
         data-reveal
       >
-        <span className="self-start font-mono text-[9px] text-gold tracking-[0.08em] uppercase max-[640px]:block max-[640px]:mb-[16px]" />
-        <h2 className="m-0 text-[clamp(53px,6vw,94px)] max-[640px]:text-[58px] font-bold leading-[0.89] tracking-[-0.075em]">
+        <h2 className="m-0 text-[clamp(48px,6vw,94px)] max-[640px]:text-[clamp(42px,11vw,58px)] font-bold leading-[0.94] tracking-[-0.075em]">
           <EncryptedText text="Learning," waitForIntro />
           <br />
           <em className="font-serif italic font-normal">
@@ -27,16 +28,24 @@ export default function CertificationsSection() {
             </DirectionAwareSelection>
           </em>
         </h2>
-        <p className="max-w-[215px] m-0 text-muted text-[12px] leading-[1.7] max-[1000px]:col-start-2 max-[640px]:mt-[22px]">
+        <p className="max-w-[32ch] justify-self-end m-0 text-muted text-[12px] leading-[1.7] max-[640px]:mt-[-8px] max-[640px]:justify-self-start">
           <EncryptedText
             text="Certificates earned through applied coursework and continued practice."
             waitForIntro
           />
         </p>
       </header>
-      <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[16px] max-w-[1280px] mx-auto">
-        {certifications.slice(0, 3).map((certificate) => (
-          <CertificationCard key={certificate.id} certificate={certificate} />
+      <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-4 max-w-[1280px] mx-auto">
+        {featuredCertifications.map((certificate, index) => (
+          <CertificationCard
+            key={certificate.id}
+            certificate={certificate}
+            className={
+              index === featuredCertifications.length - 1
+                ? "max-[1000px]:col-span-2 max-[1000px]:w-1/2 max-[1000px]:justify-self-center max-[640px]:col-span-1 max-[640px]:w-full"
+                : undefined
+            }
+          />
         ))}
       </div>
       <div className="mt-[32px] flex justify-center">

@@ -17,7 +17,7 @@ export const certifications = [
         title: "HTML, CSS, JavaScript",
         issuer: "Juliana Silva",
         date: "Course completion",
-        id: "—",
+        id: "N/A",
         image: "/certificates/html-css-javascript.png",
     },
 ];

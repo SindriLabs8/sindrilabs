@@ -5,9 +5,9 @@ import Link from "next/link";
 
 export default function CertificationsPage() {
   return (
-    <main className="min-h-screen py-[140px] px-[max(5vw,32px)] max-[640px]:py-[112px] max-[640px]:px-[24px] bg-[#0c1015] text-paper">
+    <main className="min-h-[100dvh] py-[clamp(104px,12vw,140px)] px-[clamp(20px,5vw,64px)] bg-[#0c1015] text-paper">
       <header
-        className="max-w-[800px] mx-auto mb-[72px] max-[640px]:mb-[48px]"
+        className="max-w-[800px] mx-auto mb-[clamp(44px,7vw,72px)]"
         data-reveal
       >
         <Link
@@ -17,7 +17,7 @@ export default function CertificationsPage() {
           <EncryptedText text="← Back home" waitForIntro />
         </Link>
 
-        <h1 className="m-0 text-[clamp(58px,8vw,116px)] font-bold leading-[0.82] tracking-[-0.08em]">
+        <h1 className="m-0 text-[clamp(58px,8vw,116px)] max-[640px]:text-[clamp(44px,11vw,58px)] font-bold leading-[0.9] tracking-[-0.08em]">
           <EncryptedText text="Learning," waitForIntro />
           <br />
           <em className="font-serif font-normal italic">
@@ -28,9 +28,17 @@ export default function CertificationsPage() {
           <EncryptedText text="Credentials archive" waitForIntro />
         </p>
       </header>
-      <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-[16px] max-w-[1280px] mx-auto">
-        {certifications.map((certificate) => (
-          <CertificationCard key={certificate.id} certificate={certificate} />
+      <div className="grid grid-cols-3 max-[1000px]:grid-cols-2 max-[640px]:grid-cols-1 gap-4 max-w-[1280px] mx-auto">
+        {certifications.map((certificate, index) => (
+          <CertificationCard
+            key={certificate.id}
+            certificate={certificate}
+            className={
+              index === certifications.length - 1
+                ? "max-[1000px]:col-span-2 max-[1000px]:w-1/2 max-[1000px]:justify-self-center max-[640px]:col-span-1 max-[640px]:w-full"
+                : undefined
+            }
+          />
         ))}
       </div>
     </main>
