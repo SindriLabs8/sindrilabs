@@ -1,5 +1,5 @@
-import DirectionAwareSelection from "@/components/direction-aware-selection"
-import Icon from "@/components/icon"
+import DirectionAwareSelection from "@/components/direction-aware-selection";
+import Icon from "@/components/icon";
 
 export default function ContactSection() {
   return (
@@ -18,12 +18,14 @@ export default function ContactSection() {
         </p>
       </div>
       <h2 className="text-[clamp(55px,7.1vw,108px)] tracking-[-0.075em] leading-[0.83] mt-[65px] mb-[85px] max-[800px]:my-[45px] font-semibold">
-        Let’s <DirectionAwareSelection
+        Let’s{" "}
+        <DirectionAwareSelection
           className="font-[inherit] leading-[inherit] tracking-[inherit]"
           color="#5aa6e8"
         >
           make
-        </DirectionAwareSelection>{" "}the next
+        </DirectionAwareSelection>{" "}
+        the next
         <br />
         <em className="font-serif italic font-normal text-[1.02em] tracking-[-0.08em]">
           thing matter.
@@ -67,7 +69,7 @@ export default function ContactSection() {
         <div className="grid max-[800px]:grid-cols-2">
           <a
             className="py-[28px] px-[20px] border-b border-line text-[11px] flex gap-[9px] items-center transition-all duration-[350ms] ease-editorial hover:text-gold hover:translate-x-[4px] motion-reduce:transition-none"
-            href="https://github.com/THRG1170"
+            href="https://github.com/SindriLabs8"
             target="_blank"
             rel="noreferrer"
           >
@@ -84,5 +86,5 @@ export default function ContactSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

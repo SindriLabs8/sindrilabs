@@ -1,5 +1,5 @@
-import ScrollButton from "@/components/scroll-button"
-import Image from "next/image"
+import ScrollButton from "@/components/scroll-button";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -12,15 +12,15 @@ export default function Footer() {
         <Image
           className="w-[24px] h-[24px] object-cover rounded-[7px]"
           src="/icon.jpg"
-          alt="Triputra Harza"
+          alt="Tri Putra Harza"
           width={24}
           height={24}
           priority
         />
-        <span>TH</span>
+        <span>THR</span>
       </ScrollButton>
-      <span>© 2025 Triputra Harza</span>
+      <span>© 2025 Sindri Labs</span>
       <span>Made with care / no shortcuts</span>
     </footer>
-  )
+  );
 }

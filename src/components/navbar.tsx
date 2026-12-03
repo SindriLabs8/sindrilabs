@@ -103,12 +103,12 @@ export default function Navbar() {
           <Image
             className="w-[24px] h-[24px] object-cover rounded-[7px]"
             src="/icon.jpg"
-            alt="Triputra Harza"
+            alt="Sindri Labs"
             width={24}
             height={24}
             priority
           />
-          <span>Tri Putra Harza</span>
+          <span>Sindri Labs</span>
         </a>
         <div className="flex max-[800px]:hidden p-[3px] rounded-[10px] bg-white/[0.03]">
           {NAV_ITEMS.map(([id, label]) => (
@@ -141,7 +141,7 @@ export default function Navbar() {
           </span>
           <a
             className="text-muted pt-[4px] max-[800px]:hidden"
-            href="https://github.com/THRG1170"
+            href="https://github.com/SindriLabs8"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"

@@ -1,30 +1,30 @@
-"use client"
+"use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion"
-import { useEffect, useRef, useState } from "react"
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
 
-const ease = [0.22, 1, 0.36, 1] as const
+const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function IntroLoader() {
-  const [visible, setVisible] = useState(true)
-  const reducedMotion = useReducedMotion()
-  const timer = useRef<number | null>(null)
+  const [visible, setVisible] = useState(true);
+  const reducedMotion = useReducedMotion();
+  const timer = useRef<number | null>(null);
 
   const handleExitComplete = () => {
-    document.body.dataset.introStartedAt = performance.now().toString()
-    document.body.dataset.introComplete = "true"
-    window.dispatchEvent(new Event("intro-loader-complete"))
-  }
+    document.body.dataset.introStartedAt = performance.now().toString();
+    document.body.dataset.introComplete = "true";
+    window.dispatchEvent(new Event("intro-loader-complete"));
+  };
 
   useEffect(() => {
     timer.current = window.setTimeout(
       () => setVisible(false),
       reducedMotion ? 360 : 4000,
-    )
+    );
     return () => {
-      if (timer.current) window.clearTimeout(timer.current)
-    }
-  }, [reducedMotion])
+      if (timer.current) window.clearTimeout(timer.current);
+    };
+  }, [reducedMotion]);
 
   return (
     <AnimatePresence onExitComplete={handleExitComplete}>
@@ -48,7 +48,7 @@ export default function IntroLoader() {
                 animate={{ y: "0%" }}
                 transition={{ delay: 0.16, duration: 0.62, ease }}
               >
-                Triputra Harza
+                Sindri Labs
                 <span className="inline-block w-px h-[0.78em] ml-[11px] align-[-0.08em] bg-gold animate-[loader-caret_0.7s_step-end_infinite] motion-reduce:animate-none" />
               </motion.h1>
             </div>
@@ -64,5 +64,5 @@ export default function IntroLoader() {
         </motion.div>
       )}
     </AnimatePresence>
-  )
+  );
 }

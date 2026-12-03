@@ -18,7 +18,7 @@ export default function HeroSection() {
         >
           <p className="m-0 font-mono text-[10px] tracking-[0.065em] uppercase absolute top-[98px] left-[clamp(34px,5vw,78px)] text-[#555] max-[800px]:top-[87px] max-[800px]:left-[22px] max-[800px]:text-[8px]">
             <EncryptedText
-              text="Triputra Harza / Full-stack engineer"
+              text="Sindri Labs / Software engineer"
               waitForIntro
             />
           </p>
