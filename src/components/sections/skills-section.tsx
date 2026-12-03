@@ -1,4 +1,5 @@
 import DirectionAwareSelection from "@/components/direction-aware-selection"
+import { FollowerPointerCard } from "@/components/ui/following-pointer"
 import { domains } from "@/constants/domains"
 import type { IconType } from "react-icons"
 import { FaCode, FaCreditCard, FaJava, FaServer } from "react-icons/fa6"
@@ -106,18 +107,17 @@ export default function SkillsSection() {
             </header>
             <div className="grid grid-cols-5 max-[1000px]:grid-cols-4 max-[640px]:grid-cols-2 gap-[14px] max-[640px]:gap-[9px]">
               {items.map((skill, index) => (
-                <article
-                  className="group cursor-pointer relative aspect-[1/0.92] flex flex-col items-center justify-center gap-[17px] max-[640px]:gap-[12px] p-[18px] max-[640px]:p-[12px] border border-white/[0.17] rounded-[14px] max-[640px]:rounded-[12px] bg-[#17191b] text-center overflow-hidden transition-all duration-[450ms] ease-editorial hover:z-1 hover:-translate-y-[5px] hover:border-white/[0.42] hover:bg-[#202326] hover:shadow-[0_20px_38px_rgba(0,0,0,0.32)] after:content-[''] after:absolute after:inset-[8px] after:border after:border-white/[0.045] after:rounded-[9px] after:pointer-events-none"
-                  key={skill}
-                >
-                  <SkillLogo skill={skill} />
-                  <strong className="relative z-1 max-w-[130px] text-[13px] max-[640px]:text-[11px] font-medium leading-[1.12] tracking-[-0.035em]">
-                    {skill}
-                  </strong>
-                  <i className="absolute right-[13px] bottom-[11px] text-[#7e858a] font-mono text-[8px] not-italic">
-                    0{index + 1}
-                  </i>
-                </article>
+                <FollowerPointerCard key={skill} title="SindriLabs8">
+                  <article className="group cursor-none relative aspect-[1/0.92] flex flex-col items-center justify-center gap-[17px] max-[640px]:gap-[12px] p-[18px] max-[640px]:p-[12px] border border-white/[0.17] rounded-[14px] max-[640px]:rounded-[12px] bg-[#17191b] text-center overflow-hidden transition-all duration-[450ms] ease-editorial hover:z-1 hover:-translate-y-[5px] hover:border-white/[0.42] hover:bg-[#202326] hover:shadow-[0_20px_38px_rgba(0,0,0,0.32)] after:content-[''] after:absolute after:inset-[8px] after:border after:border-white/[0.045] after:rounded-[9px] after:pointer-events-none">
+                    <SkillLogo skill={skill} />
+                    <strong className="relative z-1 max-w-[130px] text-[13px] max-[640px]:text-[11px] font-medium leading-[1.12] tracking-[-0.035em]">
+                      {skill}
+                    </strong>
+                    <i className="absolute right-[13px] bottom-[11px] text-[#7e858a] font-mono text-[8px] not-italic">
+                      0{index + 1}
+                    </i>
+                  </article>
+                </FollowerPointerCard>
               ))}
             </div>
           </section>
