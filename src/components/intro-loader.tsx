@@ -2,8 +2,11 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
+import { TypingAnimation } from "@/components/ui/typing-animation";
 
 const ease = [0.22, 1, 0.36, 1] as const;
+const wordmarkClass =
+  "m-0 text-[clamp(50px,7.3vw,122px)] max-[620px]:text-[14vw] font-semibold tracking-[-0.085em] leading-[0.88] whitespace-nowrap";
 
 export default function IntroLoader() {
   const [visible, setVisible] = useState(true);
@@ -41,16 +44,19 @@ export default function IntroLoader() {
           }}
         >
           <div className="relative z-1 min-h-full grid content-center justify-items-center text-center">
-            <div className="overflow-hidden px-[10px]">
-              <motion.h1
-                className="m-0 text-[clamp(50px,7.3vw,122px)] max-[620px]:text-[14vw] font-semibold tracking-[-0.085em] leading-[0.88] whitespace-nowrap"
-                initial={{ y: "105%" }}
-                animate={{ y: "0%" }}
-                transition={{ delay: 0.16, duration: 0.62, ease }}
-              >
-                Sindri Labs
-                <span className="inline-block w-px h-[0.78em] ml-[11px] align-[-0.08em] bg-gold animate-[loader-caret_0.7s_step-end_infinite] motion-reduce:animate-none" />
-              </motion.h1>
+            <div className="px-[10px]">
+              {reducedMotion ? (
+                <h1 className={wordmarkClass}>Sindri Labs</h1>
+              ) : (
+                <TypingAnimation
+                  as="h1"
+                  className={`${wordmarkClass} [&>span]:text-gold`}
+                  duration={110}
+                  startOnView={false}
+                >
+                  Sindri Labs
+                </TypingAnimation>
+              )}
             </div>
             <motion.p
               className="mt-[25px] mb-0 text-muted font-mono text-[9px] tracking-[0.08em] uppercase"
